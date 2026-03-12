@@ -1,0 +1,9 @@
+{
+    "name": "kana-auth-proxy",
+    "version": "1.0.0",
+    "description": "Auth proxy for KANA Furniture Shopify login",
+    "private": true,
+    "engines": {
+        "node": "20.x"
+    }
+}
